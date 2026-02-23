@@ -1,0 +1,86 @@
+
+@import url('./fonts.css');
+@import url('./_vars.css');
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html, body{
+    height: 100vh;
+    font-size: var(--main-font-size);
+    font-family: var(--main-font-family);
+    line-height: 1.6;
+    
+}
+.container{
+    max-width: var(--container-width);
+    margin: 0 auto;
+    padding: 0 15px;
+}
+.nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.nav__menu{
+    list-style: none;
+    padding-left: 0;
+     font-family: 'Staatliches';
+     font-size: 22px;
+     display: flex;
+}
+.nav__menu--item:first-child::after {
+    content: "/";
+    padding-left: 5px;
+    padding-right: 5px;
+}
+.nav__menu--item-link{
+    text-decoration: none;
+    color: black;
+}
+.lang__link{
+    text-decoration: none;
+    color: black;;
+}
+.lang{
+   font-family: 'Tourney';
+   font-size: 22px;
+}
+.heading_2{
+    font-family: var(--titale-font-family);
+font-size: 36px;
+}
+.subsection{
+    font-family: 'Farro';
+    font-size: 16px;
+
+}
+.text{
+    font-size: var(--main-font-size);
+}
+.heading{
+display: flex;
+margin-bottom: 40px;
+}
+
+.chapter{
+    margin-top: 70px;
+}
+.underline{
+    text-decoration: underline;
+}
+.bold{
+    font-weight: bold;
+}
+.code{
+    background-color: lightgrey;
+}
+.incline{
+    font-style: italic;
+}
+p{
+    margin-top:40px;
+}
+
